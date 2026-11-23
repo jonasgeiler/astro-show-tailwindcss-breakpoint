@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Biome
-        uses: biomejs/setup-biome@454fa0d884737805f48d7dc236c1761a0ac3cc13 # v2.6.0
+        uses: biomejs/setup-biome@77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7 # v2.8.0
 
       - name: Run Biome
         run: biome ci
